@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:6D5BD0,100:8A2BE2&height=200&section=header&text=Hi%20there,%20I'm%20Garvil%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20.NET%20Core%20Backend%20%E2%80%A2%20C%23&descAlignY=58&descSize=18" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:6D5BD0,100:8A2BE2&height=200&section=header&text=Hi%20there,%20I'm%20Garvil%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20C%23%20%2F%20.NET%20Backend%20%E2%80%A2%20Real-Time%20Systems&descAlignY=58&descSize=16" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=8A9BFF&center=true&vCenter=true&width=650&lines=11+years+building+production+software;.NET+Core+%2F+ASP.NET+Core+%2F+C%23+backend+systems;APIs%2C+real-time+services%2C+CI%2FCD%2C+cloud+deploy" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=8A9BFF&center=true&vCenter=true&width=650&lines=11+years+building+production+software;C%23+%2F+.NET+backend%2C+real-time+systems+%26+game+backends;Growing+into+full-stack+%E2%80%94+React%2C+Next.js%2C+Vercel" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -15,9 +15,10 @@
 
 ### 🚀 About Me
 
-- 💻 **Full-Stack Developer** — 11 years in production, C# / .NET Core backend + modern web frontend
+- 💻 **Software Engineer** — 11 years in production, backend-focused (C# / .NET)
 - 🛠️ Backend: REST APIs, service architecture, real-time systems, CI/CD pipelines
-- 🎮 Also ship real-time multiplayer game systems (Unity, Photon Fusion, Mirror, PlayFab)
+- 🎮 Real-time multiplayer game systems — Unity, Photon Fusion, Mirror, FishNet, PlayFab
+- 🌱 Expanding into full-stack — shipped an internal React/Vercel ops dashboard (build pipelines, live monitoring, analytics)
 - 📍 Based in **Pathum Thani, Thailand**
 - 🤖 Daily AI tooling user — Claude, Codex, Cursor, VS Code, and a custom MCP integration
 - 🌐 Portfolio: **[garvil-codecool.vercel.app](https://garvil-codecool.vercel.app/)**
@@ -27,21 +28,15 @@
 ### 🧰 Tech Stack
 
 <table align="center">
-<tr><td valign="top" width="34%">
+<tr><td valign="top" width="50%">
 
-**Backend & Core**
+**Core & Web**
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs" /><br/>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,react,nextjs,tailwind,vercel" /><br/>
 <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
 <img src="https://img.shields.io/badge/REST%20API-005571?style=flat-square" />
 
-</td><td valign="top" width="33%">
-
-**Frontend & Web**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vercel" />
-
-</td><td valign="top" width="33%">
+</td><td valign="top" width="50%">
 
 **Tooling & DevOps**
 
