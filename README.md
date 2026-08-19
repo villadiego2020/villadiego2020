@@ -49,12 +49,9 @@
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=villadiego2020&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=villadiego2020&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=villadiego2020&theme=tokyonight&hide_border=true" />
+  <img src="https://img.shields.io/github/followers/villadiego2020?style=for-the-badge&logo=github&color=36BCF7&labelColor=1a1a1a" />
+  <img src="https://komarev.com/ghpvc/?username=villadiego2020&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS" />
+  <img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=REPOS&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fvilladiego2020&color=8A2BE2&labelColor=1a1a1a" />
 </p>
 
 ---
