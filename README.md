@@ -14,7 +14,6 @@
 
 - 🎮 **Senior Unity Developer** — 11 years in production, real-time multiplayer systems
 - 📍 Based in **Bangkok, Thailand**
-- 🛠️ Currently building matchmaking, session sync, AOI replication & host migration for live multiplayer games
 - 🤖 Daily AI tooling user — Claude, Cursor, and a custom MCP integration driving the Unity editor
 - 🌐 Portfolio: **[garvil-codecool.vercel.app](https://garvil-codecool.vercel.app/)**
 - 💼 [LinkedIn](https://www.linkedin.com/in/garvil-villadiego-b15986155/)
@@ -52,24 +51,6 @@
   <img src="https://img.shields.io/github/followers/villadiego2020?style=for-the-badge&logo=github&color=36BCF7&labelColor=1a1a1a" />
   <img src="https://komarev.com/ghpvc/?username=villadiego2020&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS" />
   <img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=REPOS&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fvilladiego2020&color=8A2BE2&labelColor=1a1a1a" />
-</p>
-
----
-
-### 🎯 Featured Projects
-
-| Project | Description |
-|---|---|
-| 🐍 [FantasySnake-Unity](https://github.com/villadiego2020/FantasySnake-Unity) | Fantasy-themed Snake game built in Unity (ShaderLab visual effects) |
-| ⚔️ [MobaDemo-Mirror-Unity](https://github.com/villadiego2020/MobaDemo-Mirror-Unity) | MOBA-style multiplayer demo using Mirror networking |
-| 🃏 [TrinityDuel](https://github.com/villadiego2020/TrinityDuel) | Card battler game built with React.js & Node.js |
-
----
-
-### 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/villadiego2020/villadiego2020/output/github-contribution-grid-snake.svg" alt="snake animation" />
 </p>
 
 ---
