@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Garvil — C# Software Engineer</title>
+  <desc id="desc">Real-time systems. Backend integration. Developer tools.</desc>
+  <rect width="1200" height="360" rx="12" fill="#0d1117"/>
+  <path d="M48 48h32" stroke="#8ceac0" stroke-width="4"/>
+  <text x="96" y="55" fill="#8ceac0" font-family="monospace" font-size="18" letter-spacing="3">ENGINEER / BUILDER</text>
+  <text x="1148" y="55" text-anchor="end" fill="#a7b0ba" font-family="monospace" font-size="18">C# / .NET</text>
+  <text x="44" y="200" fill="#f0f6fc" font-family="Arial, Helvetica, sans-serif" font-size="126" font-weight="700" letter-spacing="-7">GARVIL<tspan fill="#8ceac0">.</tspan></text>
+  <text x="50" y="248" fill="#c4cdd6" font-family="Arial, Helvetica, sans-serif" font-size="25">Real-time systems. Backend integration. Developer tools.</text>
+  <path d="M48 283h1104" stroke="#30363d"/>
+  <text x="50" y="320" fill="#a7b0ba" font-family="monospace" font-size="17" letter-spacing="1">11 YEARS BUILDING WITH C#</text>
+  <text x="1148" y="320" text-anchor="end" fill="#8ceac0" font-family="monospace" font-size="17">keep it clear. make it work.</text>
+</svg>
