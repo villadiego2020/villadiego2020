@@ -1,23 +1,22 @@
-![Garvil — C# Software Engineer. Real-time systems, backend integration, and developer tools.](./header.svg)
+<a href="https://garvil-codecool.vercel.app/"><img src="./blueprint.png" width="100%" alt="Garvil Villadiego, C# Software Engineer. Real-time systems, backend integration, and developer tools." /></a>
 
-**[Explore my work ↗](https://garvil-codecool.vercel.app/)** &nbsp; / &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/garvil-villadiego-b15986155/)
+<img src="./open-source-heading.svg" width="100%" alt="Open source" />
 
-### A little context
+<p>
+  <a href="https://github.com/villadiego2020/ai-mcp-unity-server"><img src="./unity-mcp-card.svg" width="49%" alt="AI Unity MCP Server on GitHub" /></a>
+  <a href="https://github.com/villadiego2020/ai-agent-memory-rules"><img src="./memory-rules-card.svg" width="49%" alt="AI Agent Memory Rules on GitHub" /></a>
+</p>
 
-I'm Garvil, a **C# software engineer** with 11 years of production experience, primarily in Unity. I build the systems behind the experience — networking, service integration, performance, and tools that help teams ship.
+**[Explore portfolio ↗](https://garvil-codecool.vercel.app/)** &nbsp; / &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/garvil-villadiego-b15986155/)
 
-### Built around three things
+<details>
+<summary>About my work</summary>
 
-**01 / Real-time systems**  
-Multiplayer networking, state synchronization, and matchmaking.
+I'm Garvil, a C# software engineer with 11 years of production experience, primarily in Unity. I build real-time multiplayer systems, service integrations, and performance tools.
 
-**02 / Tools that ship**  
-Build automation, CI/CD pipelines, and internal dashboards.
+My work includes state synchronization, matchmaking, build automation, CI/CD, and internal dashboards. I'm also expanding into React and Node.js through AI-assisted development.
 
-**03 / Beyond the engine**  
-Expanding into React and Node.js through AI-assisted development.
-
----
-
-**Core** &nbsp; C# · .NET · Unity · Photon Fusion · PlayFab  
+**Core** &nbsp; C# · .NET · Unity · Photon Fusion · PlayFab<br />
 **Web & tooling** &nbsp; React · Node.js · Git · GitHub Actions
+
+</details>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="224" viewBox="0 0 552 224" role="img" aria-labelledby="title description">
+  <title id="title">AI Agent Memory Rules</title>
+  <desc id="description">Three stacked gold-edged circuit boards with external connections on a dark background.</desc>
+  <defs>
+    <linearGradient id="board" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#113c3d"/><stop offset="1" stop-color="#061c21"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ffda93"/><stop offset="1" stop-color="#e49b42"/>
+    </linearGradient>
+    <g id="layer" stroke-linejoin="round">
+      <path d="m92 55 80-39 67 31v5l-80 39-67-31Z" fill="#0c2729" stroke="url(#rim)" stroke-width="1.65"/>
+      <path d="m92 55 67 31 80-39m-80 39v5" fill="none" stroke="#efb56b" stroke-width="1.25"/>
+      <path d="m99 54 73-35 60 28-73 35Z" fill="url(#board)" stroke="#a4733e" stroke-width=".8"/>
+      <g fill="none" stroke="#efb866" stroke-linecap="round">
+        <path d="m121 54 54-27m-44 32 58-29m-46 34 55-27m-45 32 55-27m-43 32 52-26" stroke-width="1.25"/>
+        <path d="m108 54 9 5m84-17 7 4m9 2 4 2m-67 26 6 3m10-52 6 3" stroke-width=".6" stroke-opacity=".6"/>
+      </g>
+      <g fill="#072729" stroke="#f0be70" stroke-width=".75">
+        <ellipse cx="102" cy="55" rx="2.3" ry="1.15"/><ellipse cx="172" cy="22" rx="2.3" ry="1.15"/>
+        <ellipse cx="226" cy="47" rx="2.3" ry="1.15"/><ellipse cx="159" cy="79" rx="2.3" ry="1.15"/>
+      </g>
+      <path d="m99 61 43 20m25 1 61-30m-74 36 4 2" fill="none" stroke="#b3824e" stroke-width=".7" opacity=".87"/>
+    </g>
+  </defs>
+  <path fill="#0d1117" d="M0 0h552v224H0z"/>
+  <path d="M1 13v195" stroke="#484f58" stroke-width="1"/>
+  <g transform="translate(20 0)">
+    <g fill="none" stroke="#af8043" stroke-width=".65" stroke-dasharray="2.5 3.5" opacity=".74">
+      <path d="M92 79v116m147-116v109m-80-59v83m13-129v107"/>
+      <path d="M71 179 159 215 253 170M73 190l23-11m148-4 15 7M149 208l20 11m0-11-20 11"/>
+    </g>
+    <g fill="none" stroke="#f3b85e" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45">
+      <path d="M38 73h13q8 0 10 9l2 5q2 5 8 5h22M23 103h70m-55 30h13q8 0 10-9l2-5q2-5 9-5h21m145-18h33q8 0 11-9l2-5q2-9 9-9h12m-68 33h31l23-7h30m-84 17h36q7 0 11 6l2 4q3 5 9 5h13"/>
+      <path d="M253 97v39q0 5-5 5h-9m13-34 9 4h11" stroke-width="1"/>
+      <g fill="#0d1117">
+        <circle cx="36" cy="73" r="4"/><circle cx="22" cy="103" r="4"/><circle cx="36" cy="133" r="4"/>
+        <circle cx="306" cy="73" r="4"/><circle cx="322" cy="99" r="4"/><circle cx="310" cy="131" r="4"/>
+      </g>
+      <path d="M75 92h6m-28 11h5m15 11h6m201-8h7" stroke="#ffe1a0" stroke-width="1.75"/>
+    </g>
+    <use href="#layer" y="95"/>
+    <use href="#layer" y="48"/>
+    <use href="#layer"/>
+  </g>
+  <text x="379" y="102" fill="#f9ebd2" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700">
+    <tspan x="379">AI Agent</tspan><tspan x="379" dy="29" textLength="149" lengthAdjust="spacingAndGlyphs">Memory Rules</tspan>
+  </text>
+  <path d="M380 150h59" fill="none" stroke="#f1b761" stroke-width="2.2"/>
+</svg>

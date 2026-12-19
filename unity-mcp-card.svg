@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="224" viewBox="0 0 552 224" role="img" aria-labelledby="title description">
+  <title id="title">AI Unity MCP Server</title>
+  <desc id="description">Gold technical drawing of a cube surrounded by detached plates and four satellite chips.</desc>
+  <defs>
+    <linearGradient id="right" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#12403f"/><stop offset="1" stop-color="#07191d"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ffe1a4"/><stop offset="1" stop-color="#e49d46"/>
+    </linearGradient>
+    <g id="satellite" stroke-linejoin="round">
+      <path d="M0 0 19-9 38 0 38 3 19 12 0 3Z" fill="#102729" stroke="#e9a956"/>
+      <path d="M0 0 19 9 38 0M19 9v3" fill="none" stroke="#efb76a"/>
+      <path d="m6 0 13-6 13 6-13 6Z" fill="none" stroke="#be832e" opacity=".52"/>
+      <ellipse cx="19" cy="0" rx="3" ry="1.45" fill="#082124" stroke="#f6c37b"/>
+    </g>
+    <g id="plate" stroke-linejoin="round">
+      <path d="m86 34 50-24 50 24v5l-50 24-50-24Z" fill="#0a2b30" stroke="url(#gold)" stroke-width="2"/>
+      <path d="m86 34 50 24 50-24m-50 24v5" fill="none" stroke="#edb166" stroke-width="1.4"/>
+      <path d="m96 34 40-19 40 19-40 19Z" fill="none" stroke="#d69e54" opacity=".72"/>
+      <path d="m110 29 26 13 25-12m-31-12v7l-9 4m15 15v5m15-26h6m12 10v2" fill="none" stroke="#d19850" stroke-width=".65" opacity=".61"/>
+      <ellipse cx="136" cy="34" rx="4.5" ry="2.25" fill="#06262a" stroke="#f1b96a" stroke-width="1"/>
+      <path d="M99 34h2m69 0h2m-37-15h2m-2 29h2" stroke="#f3c47a" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <path fill="#0d1117" d="M0 0h552v224H0z"/>
+  <g transform="translate(24 1)">
+    <g fill="none" stroke="#b68546" stroke-width=".75" stroke-dasharray="3 4" opacity=".74">
+      <path d="M136 3v199M88 37v145m96-145v145M28 83l108-51 105 51M28 163l108-50 105 50m-213-80 108 52 105-52M28 163l108 52 105-52"/>
+      <path d="M96 50v117m80-117v117M17 112h236M136 199v18"/>
+    </g>
+    <use href="#satellite" x="9" y="84"/>
+    <use href="#satellite" x="222" y="84"/>
+    <use href="#satellite" x="9" y="164"/>
+    <use href="#satellite" x="222" y="164"/>
+    <use href="#plate" x="0" y="150"/>
+    <g stroke-linejoin="round">
+      <path d="M88 83 136 60 184 83 136 107Z" fill="#123537" stroke="url(#gold)" stroke-width="2.3"/>
+      <path d="M88 83 136 107v53l-48-23Z" fill="#0b292c" stroke="url(#gold)" stroke-width="2.3"/>
+      <path d="m136 107 48-24v54l-48 23Z" fill="url(#right)" stroke="url(#gold)" stroke-width="2.3"/>
+      <g stroke="#dc9f52" stroke-width=".85" fill="none" opacity=".72">
+        <path d="m95 83 41-19 41 19-41 21Z"/>
+        <path d="m94 94 36 17v39l-36-17Zm48 17 36-17v39l-36 17Z"/>
+        <path d="m99 100 7 3v20l18 8v11m-26-30 19 9v-9m-17 16 13 6v-11m13-52 22 10-14 7-17-7m31-14-10 6 21 10-18 9v5m-36-10 22 11m23-6 17-8m-17 59v-10l16-8v-12m11-13-17 8v12l-8 4m20-26v12l8-4m-33 19 10-4v-13"/>
+        <path d="M107 71v10m28-15v12m-40 40v13m82-15v14"/>
+      </g>
+      <g fill="#0a2c30" stroke="#f1bb70">
+        <circle cx="136" cy="83" r="3"/>
+        <circle cx="106" cy="121" r="3.6"/>
+        <circle cx="163" cy="121" r="3.6"/>
+        <path d="m120 75 4 2-4 2-4-2Z" stroke-width=".7"/>
+        <path d="m153 86 4 2-4 2-4-2Z" stroke-width=".7"/>
+      </g>
+      <path d="m89 83 47 23 47-23m-47 23v53" fill="none" stroke="#ffe0a1" stroke-width="1.4"/>
+    </g>
+    <use href="#plate"/>
+  </g>
+  <g fill="#f9ebd2" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700">
+    <text x="305" y="111" textLength="226" lengthAdjust="spacingAndGlyphs">AI Unity MCP Server</text>
+  </g>
+  <path d="M306 130h59" fill="none" stroke="#f1b761" stroke-width="2.2"/>
+</svg>
